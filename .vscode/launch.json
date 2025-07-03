@@ -36,5 +36,28 @@ services:
     ]
 }git add render.yaml
 git commit -m "Add render.yaml"
-git push
+git
 
+  }
+  configurations:
+  type: node- terminal
+  javascriptdebugterminal
+  request launch
+  cwd ${eworkspacefolder}
+}
+Push to github
+git push origin main
+}
+git push origin main 
+}
+
+git add {
+  "version": "0.2.0",
+  "configurations": [],
+  "compounds": []
+}render.yaml
+git commit -m "add render.yaml{
+  "version": "0.2.0",
+  "configurations": [],
+  "compounds": []
+}
